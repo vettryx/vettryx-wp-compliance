@@ -4,6 +4,9 @@
  * Plugin URI:  https://github.com/vettryx/vettryx-wp-core
  * Description: Submódulo do VETTRYX WP Core para gestão de privacidade, LGPD e notificação de incidentes de segurança.
  * Version:     1.0.0
+ * Requires at least: 6.4
+ * Requires PHP: 8.2
+ * Text Domain: vettryx-wp-compliance
  * Author:      VETTRYX Tech
  * Author URI:  https://vettryx.com.br
  * License:     Proprietária (Uso Comercial Exclusivo)
